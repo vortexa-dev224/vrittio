@@ -1,0 +1,14 @@
+var NOTE_BN='বিস্তারিত তথ্য (যোগ্যতা, ডেডলাইন, কভারেজ) এখনো যাচাই করা হচ্ছে। অফিসিয়াল ওয়েবসাইট দেখে নিশ্চিত হোন।';
+var NOTE='Details such as eligibility, deadlines and coverage are still being verified. Please confirm on the official website.';
+var DATA=[
+{id:'mext-japan',title:'Japanese Government (MEXT) Scholarship',country:'japan',cname:'Japan',flag:'🇯🇵',org:'Government of Japan (MEXT)',levels:['Undergraduate','Master','PhD'],funding:'Fully funded',url:'https://www.studyinjapan.go.jp/en/',src:'Study in Japan (official)'},
+{id:'daad-germany',title:'DAAD Scholarships',country:'germany',cname:'Germany',flag:'🇩🇪',org:'DAAD (German Academic Exchange Service)',levels:['Master','PhD'],funding:'Varies',url:'https://www.daad.de/en/',src:'DAAD (official)'},
+{id:'gks-korea',title:'Global Korea Scholarship (GKS)',country:'south-korea',cname:'South Korea',flag:'🇰🇷',org:'Government of South Korea (NIIED)',levels:['Undergraduate','Master','PhD'],funding:'Fully funded',url:'https://www.studyinkorea.go.kr/en/main.do',src:'Study in Korea (official)'},
+{id:'australia-awards',title:'Australia Awards Scholarships',country:'australia',cname:'Australia',flag:'🇦🇺',org:'Australian Government (DFAT)',levels:['Master','PhD'],funding:'Fully funded',url:'https://www.dfat.gov.au/people-to-people/australia-awards',src:'DFAT (official)'},
+{id:'vanier-canada',title:'Vanier Canada Graduate Scholarships',country:'canada',cname:'Canada',flag:'🇨🇦',org:'Government of Canada',levels:['PhD'],funding:'Varies',url:'https://vanier.gc.ca/en/home-accueil.html',src:'Vanier CGS (official)'},
+{id:'fulbright-usa',title:'Fulbright Foreign Student Program',country:'usa',cname:'United States',flag:'🇺🇸',org:'U.S. Department of State',levels:['Master','PhD'],funding:'Varies',url:'https://foreign.fulbrightonline.org/',src:'Fulbright (official)'},
+{id:'chevening-uk',title:'Chevening Scholarships',country:'uk',cname:'United Kingdom',flag:'🇬🇧',org:'UK Government (FCDO)',levels:['Master'],funding:'Fully funded',url:'https://www.chevening.org/',src:'Chevening (official)'},
+{id:'csc-china',title:'Chinese Government Scholarship (CSC)',country:'china',cname:'China',flag:'🇨🇳',org:'China Scholarship Council',levels:['Undergraduate','Master','PhD'],funding:'Fully funded',url:'https://www.campuschina.org/',src:'Campus China (official)'},
+{id:'sh-hungary',title:'Stipendium Hungaricum',country:'hungary',cname:'Hungary',flag:'🇭🇺',org:'Government of Hungary',levels:['Undergraduate','Master','PhD'],funding:'Fully funded',url:'https://stipendiumhungaricum.hu/',src:'Stipendium Hungaricum (official)'}
+];
+var SAVED={get:function(){try{return JSON.parse(localStorage.getItem('saved')||'[]')}catch(e){return[]}},toggle:function(id){var a=this.get(),i=a.indexOf(id);if(i<0)a.push(id);else a.splice(i,1);try{localStorage.setItem('saved',JSON.stringify(a))}catch(e){}return i<0}};

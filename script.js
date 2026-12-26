@@ -7,7 +7,7 @@ document.addEventListener('click',function(e){
  if(a){e.preventDefault();toast(document.documentElement.lang==='bn'?'শীঘ্রই আসছে':'Coming soon')}
 });
 var s=document.querySelector('.search');
-if(s)s.addEventListener('submit',function(e){e.preventDefault();toast(document.documentElement.lang==='bn'?'স্কলারশিপ সার্চ শীঘ্রই আসছে':'Scholarship search coming soon')});
+if(s)s.addEventListener('submit',function(e){e.preventDefault();var q=s.querySelector('input').value;location.href=(document.body.dataset.root||'')+'scholarships.html?q='+encodeURIComponent(q)});
 // language toggle
 var L=document.getElementById('lang');
 function apply(l){
